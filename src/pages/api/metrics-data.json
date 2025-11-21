@@ -1,0 +1,27 @@
+{
+  "users": {
+    "title": "Total Users",
+    "description": "Total number of users",
+    "amount": 4
+  },
+  "time_logged": {
+    "title": "Time logged",
+    "description": "Percentage of time logged",
+    "progress": 75,
+    "amount": 56,
+    "unit": "hours"
+  },
+  "revenue": {
+    "title": "Revenue",
+    "description": "Percentage of revenue goal reached",
+    "amount": 2000,
+    "progress": 34,
+    "unit": "€"
+  },
+  "invoiced": {
+    "title": "Invoiced",
+    "description": "Amount invoiced",
+    "amount": 1000,
+    "unit": "€"
+  }
+}

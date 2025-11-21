@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "date": "2025-09-01",
+    "title": "Étude du terrain",
+    "description": "Analyser la topographie et les contraintes environnementales du site avant conception.",
+    "done": true,
+    "assigned_to": "Jean Dupont"
+  },
+  {
+    "id": 2,
+    "date": "2025-09-02",
+    "title": "Relevé des existants",
+    "description": "Effectuer un relevé précis des bâtiments ou structures déjà présentes sur le terrain.",
+    "done": true,
+    "assigned_to": "Sophie Martin"
+  },
+  {
+    "id": 3,
+    "date": "2025-09-03",
+    "title": "Esquisse du projet",
+    "description": "Réaliser les premiers croquis de conception pour définir les grandes lignes architecturales.",
+    "done": true,
+    "assigned_to": "Paul Lefèvre"
+  },
+  {
+    "id": 4,
+    "date": "2025-09-04",
+    "title": "Avant-projet sommaire (APS)",
+    "description": "Présenter les premières intentions de volumes et d’implantation du bâtiment.",
+    "done": false,
+    "assigned_to": "Clara Bernard"
+  },
+  {
+    "id": 5,
+    "date": "2025-09-05",
+    "title": "Avant-projet définitif (APD)",
+    "description": "Finaliser les plans d’ensemble, coupes et façades pour validation client.",
+    "done": false,
+    "assigned_to": "Luc Morel"
+  },
+  {
+    "id": 6,
+    "date": "2025-09-06",
+    "title": "Choix des matériaux",
+    "description": "Sélectionner les matériaux principaux : façade, toiture, revêtements, menuiseries.",
+    "done": false,
+    "assigned_to": "Élodie Garnier"
+  },
+  {
+    "id": 7,
+    "date": "2025-09-07",
+    "title": "Étude thermique et énergétique",
+    "description": "Analyser la performance énergétique du projet et vérifier la conformité RT2020.",
+    "done": true,
+    "assigned_to": "Julien Caron"
+  },
+  {
+    "id": 8,
+    "date": "2025-09-08",
+    "title": "Validation du plan masse",
+    "description": "Confirmer l’implantation du bâtiment sur le terrain avec respect des limites séparatives.",
+    "done": true,
+    "assigned_to": "Amélie Roche"
+  },
+  {
+    "id": 9,
+    "date": "2025-09-09",
+    "title": "Dépôt du permis de construire",
+    "description": "Préparer et déposer le dossier complet de demande de permis en mairie.",
+    "done": true,
+    "assigned_to": "Nicolas Perrin"
+  },
+  {
+    "id": 10,
+    "date": "2025-09-10",
+    "title": "Plans d’exécution",
+    "description": "Élaborer les plans détaillés nécessaires aux entreprises pour l’exécution du chantier.",
+    "done": true,
+    "assigned_to": "Camille Laurent"
+  },
+  {
+    "id": 11,
+    "date": "2025-09-11",
+    "title": "Consultation des entreprises",
+    "description": "Lancer les appels d’offres et analyser les devis pour choisir les prestataires.",
+    "done": true,
+    "assigned_to": "Thomas Blanchard"
+  },
+  {
+    "id": 12,
+    "date": "2025-09-12",
+    "title": "Préparation du chantier",
+    "description": "Mettre en place les installations de chantier et le planning prévisionnel.",
+    "done": true,
+    "assigned_to": "Sarah Fontaine"
+  },
+  {
+    "id": 13,
+    "date": "2025-09-13",
+    "title": "Suivi de gros œuvre",
+    "description": "Contrôler la réalisation des fondations, murs porteurs et dalles.",
+    "done": true,
+    "assigned_to": "Hugo Martin"
+  },
+  {
+    "id": 14,
+    "date": "2025-09-14",
+    "title": "Pose de la charpente",
+    "description": "Assurer la bonne installation de la charpente bois ou métallique selon les plans.",
+    "done": true,
+    "assigned_to": "Nina Lopez"
+  },
+  {
+    "id": 15,
+    "date": "2025-09-15",
+    "title": "Étanchéité et couverture",
+    "description": "Vérifier la pose de la toiture et la conformité des solutions d’étanchéité.",
+    "done": false,
+    "assigned_to": "Alexandre Petit"
+  },
+  {
+    "id": 16,
+    "date": "2025-09-16",
+    "title": "Second œuvre : menuiseries",
+    "description": "Poser les fenêtres, portes et autres menuiseries intérieures et extérieures.",
+    "done": false,
+    "assigned_to": "Mélanie Moreau"
+  },
+  {
+    "id": 17,
+    "date": "2025-09-17",
+    "title": "Finitions intérieures",
+    "description": "Procéder à la pose des sols, peintures et revêtements muraux.",
+    "done": true,
+    "assigned_to": "Lucas Henry"
+  },
+  {
+    "id": 18,
+    "date": "2025-09-18",
+    "title": "Contrôle de conformité",
+    "description": "Effectuer les vérifications techniques avant la réception du chantier.",
+    "done": true,
+    "assigned_to": "Julie Marchand"
+  },
+  {
+    "id": 19,
+    "date": "2025-09-19",
+    "title": "Réception des travaux",
+    "description": "Organiser la visite de fin de chantier et signer le procès-verbal de réception.",
+    "done": true,
+    "assigned_to": "Maxime Roussel"
+  },
+  {
+    "id": 20,
+    "date": "2025-09-20",
+    "title": "Remise des clés",
+    "description": "Finaliser la livraison du bâtiment au maître d’ouvrage avec les documents techniques.",
+    "done": true,
+    "assigned_to": "Laura Lambert"
+  }
+]
